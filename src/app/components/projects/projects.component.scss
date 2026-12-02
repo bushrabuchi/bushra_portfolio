@@ -243,7 +243,17 @@
     align-items: start;
     flex-direction: column;
   }
+  .slider-btns {
+    width: 100%;
+    justify-content: flex-end;
+  }
   .project-grid {
     grid-template-columns: 1fr;
+  }
+  .project-art {
+    height: 170px;
+  }
+  .project-body p {
+    min-height: 0;
   }
 }

@@ -34,5 +34,6 @@
   }
   .portfolio-stage {
     min-height: calc(100vh - 68px);
+    overflow: clip;
   }
 }

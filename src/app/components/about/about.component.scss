@@ -62,6 +62,15 @@
   font-size: 1.5rem;
   color: #9b7eff;
 }
+.stat-value {
+  display: block;
+  min-height: 34px;
+  color: #a78cff;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
 .about-cards b,
 .about-cards small {
   display: block;

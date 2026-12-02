@@ -72,4 +72,16 @@ a {
   .container {
     width: min(100% - 28px, 1160px);
   }
+  .btn {
+    min-height: 44px;
+  }
+  h1,
+  h2,
+  h3,
+  p,
+  a,
+  li,
+  span {
+    overflow-wrap: anywhere;
+  }
 }

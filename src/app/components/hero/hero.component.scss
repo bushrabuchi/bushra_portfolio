@@ -375,6 +375,9 @@ h1 strong {
   .hero-grid {
     padding: 50px 0 20px;
   }
+  .eyebrow {
+    font-size: 0.58rem;
+  }
   h1 {
     font-size: clamp(2.2rem, 9vw, 3rem);
   }
@@ -383,9 +386,11 @@ h1 strong {
   }
   .hero-visual {
     height: 400px;
-    transform: scale(0.88);
+    transform: scale(0.78);
     transform-origin: top center;
-    margin-bottom: -45px;
+    width: 128%;
+    left: -14%;
+    margin-bottom: -85px;
   }
   .glow-orb {
     width: 290px;

@@ -107,6 +107,18 @@
 }
 @media (max-width: 500px) {
   .contact-copy h2 {
-    font-size: 3rem;
+    font-size: 2.65rem;
+  }
+  .contact-actions {
+    width: 100%;
+  }
+  .contact-actions .btn {
+    width: 100%;
+  }
+  .contact-panel {
+    padding: 20px;
+  }
+  .contact-row a {
+    font-size: 0.72rem;
   }
 }

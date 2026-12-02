@@ -122,6 +122,15 @@
   }
 }
 @media (max-width: 600px) {
+  .detail-panel {
+    padding: 54px 0 64px;
+  }
+  .heading-row {
+    gap: 18px;
+  }
+  .big-title {
+    font-size: 2.45rem;
+  }
   .skill-grid {
     grid-template-columns: 1fr;
   }
