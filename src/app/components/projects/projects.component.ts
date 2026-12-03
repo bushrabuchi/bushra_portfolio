@@ -77,6 +77,16 @@ export class ProjectsComponent {
     },
     {
       number: '04',
+      title: 'TeamTask – Service Booking Mobile App',
+      description:
+        'Cross-platform service booking application featuring role-based user experiences, service discovery, booking management, reusable UI components and responsive mobile-first architecture.',
+      stack: ['React Native', 'Expo', 'TypeScript', 'React Navigation', 'REST API Integration'],
+      type: 'MOBILE APP DEMO',
+      demo: 'https://teamtask-task-management-mobile.vercel.app/',
+      github: 'https://github.com/bushrabuchi/teamtask-task-management',
+    },
+    {
+      number: '05',
       title: 'ProcureAI Supplier Portal',
       description:
         'Supplier frontend demo with RFQ browsing, quotation submission, form validation and demo session handling.',
@@ -85,8 +95,9 @@ export class ProjectsComponent {
       demo: 'https://procure-ai-supplier-portal.vercel.app/',
       github: 'https://github.com/bushrabuchi/procureAI-supplier-portal',
     },
+
     {
-      number: '05',
+      number: '06',
       title: 'Customizable Angular Dashboard',
       description:
         'Dashboard demo with chart, statistics and table widgets, analytics, settings, theme controls and client-side route guards.',
@@ -96,7 +107,7 @@ export class ProjectsComponent {
       github: 'https://github.com/bushrabuchi/angular-dashboard',
     },
     {
-      number: '06',
+      number: '07',
       title: 'Travel Website with AI and ML',
       description:
         'React travel storefront with package search and FastAPI integration for fare estimates, recommendations and review sentiment. ML experiments use generated training datasets.',
@@ -106,7 +117,7 @@ export class ProjectsComponent {
       github: 'https://github.com/bushrabuchi/travel_website_AI-ML',
     },
     {
-      number: '07',
+      number: '08',
       title: 'Flysmart Ticketing',
       description:
         'Flight-search and booking demo with traveller details, simulated payment and e-ticket views. Express APIs support flight and booking data; no real tickets or payments are issued.',
@@ -116,7 +127,7 @@ export class ProjectsComponent {
       github: 'https://github.com/bushrabuchi/flysmart-ticketing',
     },
     {
-      number: '08',
+      number: '09',
       title: 'React Admin Dashboard',
       description:
         'Learning and demonstration dashboard with data grids, interactive charts, a calendar and validated forms.',
@@ -126,7 +137,7 @@ export class ProjectsComponent {
       github: 'https://github.com/bushrabuchi/react-admin-dashboard-master',
     },
     {
-      number: '09',
+      number: '10',
       title: 'Bushra Portfolio',
       description:
         'Angular portfolio presenting professional experience, technical skills, project work and contact information through reusable components and responsive layouts.',
@@ -136,7 +147,7 @@ export class ProjectsComponent {
       github: 'https://github.com/bushrabuchi/bushra_portfolio',
     },
     {
-      number: '10',
+      number: '11',
       title: 'Travel BI Analytics',
       description:
         'Professional travel-agency BI application with sales and turnover dashboards, reporting and business-data validation.',
@@ -146,7 +157,7 @@ export class ProjectsComponent {
       github: '',
     },
     {
-      number: '11',
+      number: '12',
       title: 'SkyTraacs Airline BI',
       description:
         'Professional airline analytics and reporting application, combining dashboard development, backend integration and validation of business metrics.',
@@ -156,7 +167,7 @@ export class ProjectsComponent {
       github: '',
     },
     {
-      number: '12',
+      number: '13',
       title: 'Mobile BI Application',
       description:
         'Professional BI application with a React-based interface, Python backend, REST API integration and interactive data visualizations.',
@@ -166,7 +177,7 @@ export class ProjectsComponent {
       github: '',
     },
     {
-      number: '13',
+      number: '14',
       title: 'TRAACS ETL Pipelines',
       description:
         'Professional Python pipelines that extract, transform and load travel-agency data for BI dashboards, with SQL checks for data consistency.',
@@ -176,7 +187,7 @@ export class ProjectsComponent {
       github: '',
     },
     {
-      number: '14',
+      number: '15',
       title: 'SkyTraacs ETL Pipelines',
       description:
         'Professional airline-data pipelines supporting BI reporting through extraction, transformation, loading and data validation.',
@@ -186,7 +197,7 @@ export class ProjectsComponent {
       github: '',
     },
     {
-      number: '15',
+      number: '16',
       title: 'Kidney Disease Classification',
       description:
         'Deep-learning image-classification learning project with model-development and experiment-tracking work. Built for educational use.',
@@ -196,7 +207,7 @@ export class ProjectsComponent {
       github: 'https://github.com/bushrabuchi/Kidney-Disease-Classification-Deep-Learning-Project',
     },
     {
-      number: '16',
+      number: '17',
       title: 'Boston House Price Prediction',
       description:
         'Machine-learning learning project with a regression notebook, saved model and Python web interface for house-price prediction.',
@@ -206,7 +217,7 @@ export class ProjectsComponent {
       github: 'https://github.com/bushrabuchi/bostonhousepricing',
     },
     {
-      number: '17',
+      number: '18',
       title: 'MLflow Experiments',
       description:
         'Python experimentation repository with MLflow scripts and examples of text generation and summaries in different formats.',
@@ -216,7 +227,7 @@ export class ProjectsComponent {
       github: 'https://github.com/bushrabuchi/mlflow-3.0',
     },
     {
-      number: '18',
+      number: '19',
       title: 'Applied Machine Learning Projects',
       description:
         'Course projects covering predictive maintenance, patient-risk classification and banking credit-risk analysis, including model training and output validation.',
@@ -226,7 +237,7 @@ export class ProjectsComponent {
       github: '',
     },
     {
-      number: '19',
+      number: '20',
       title: 'Java Steganography',
       description:
         'College project exploring how text and image data can be hidden within digital media for message exchange.',
